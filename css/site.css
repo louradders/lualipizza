@@ -643,3 +643,36 @@ h2.section-label {
         color: #111;
     }
 }
+
+/* Readability: small spaced-out labels a touch bigger, and tighter on phones */
+.section > h2,
+.section-title {
+    font-size: 0.75rem;
+}
+
+.card .more,
+.footer-heading,
+.key-facts dt {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+}
+
+@media (max-width: 560px) {
+    .section > h2,
+    .section-title {
+        letter-spacing: 0.3em;
+    }
+}
+
+/* Compact menu on event pages */
+.menu-list .name { font-size: 1.2rem; }
+.menu-list .desc { font-size: 0.7rem; line-height: 1.6; }
+.menu-list li { padding: 14px 0; }
+
+@media (min-width: 640px) {
+    .menu-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 40px;
+    }
+}
