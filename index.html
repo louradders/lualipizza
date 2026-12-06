@@ -1,11 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luali Pizza</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <title>Luali Pizza | Neapolitan Pizza &amp; Pizza Catering in Essex</title>
+    <meta name="description" content="Handmade Neapolitan pizza at pop-ups in Chelmsford and Braintree, Fri &amp; Sat 5–9pm. Pizza catering for weddings, parties and events across Essex.">
+    <link rel="canonical" href="https://www.lualipizza.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Luali Pizza">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:title" content="Luali Pizza | Neapolitan Pizza &amp; Pizza Catering in Essex">
+    <meta property="og:description" content="Handmade Neapolitan pizza at pop-ups in Chelmsford and Braintree, Fri &amp; Sat 5–9pm. Pizza catering for weddings, parties and events across Essex.">
+    <meta property="og:url" content="https://www.lualipizza.com/">
+    <meta property="og:image" content="https://www.lualipizza.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Luali Pizza logo">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/site.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FoodEstablishment",
+      "@id": "https://www.lualipizza.com/#business",
+      "name": "Luali Pizza",
+      "url": "https://www.lualipizza.com/",
+      "logo": "https://www.lualipizza.com/logo.png",
+      "image": "https://www.lualipizza.com/images/og-image.jpg",
+      "description": "Handmade Neapolitan pizza with dough made from scratch and Fior di Latte mozzarella. Pop-ups across Essex every Friday and Saturday, and pizza catering for weddings, parties and corporate events.",
+      "telephone": "+447301573944",
+      "servesCuisine": ["Pizza", "Neapolitan pizza", "Italian"],
+      "hasMenu": "https://www.lualipizza.com/#menu",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chelmsford",
+        "addressRegion": "Essex",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Chelmsford" },
+        { "@type": "City", "name": "Braintree" },
+        { "@type": "AdministrativeArea", "name": "Essex" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/lualipizza",
+        "https://www.facebook.com/lualipizza",
+        "https://www.tiktok.com/@lualipizza"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["https://schema.org/Friday", "https://schema.org/Saturday"],
+          "opens": "17:00",
+          "closes": "21:00"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Wedding pizza catering",
+            "serviceType": "Wedding catering",
+            "url": "https://www.lualipizza.com/privateevents.html"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Birthday and party pizza catering",
+            "serviceType": "Party catering",
+            "url": "https://www.lualipizza.com/privateevents.html"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corporate pizza catering",
+            "serviceType": "Corporate catering",
+            "url": "https://www.lualipizza.com/privateevents.html"
+          }
+        }
+      ]
+    }
+    </script>
+    <!-- TODO: add "priceRange" (e.g. "££") once you confirm pricing. Add more towns to areaServed once you confirm them. -->
+    <!-- TODO: change the makesOffer URLs to the event pages once they exist (Step 3). -->
     <style>
         html {
             scroll-behavior: smooth;
@@ -79,9 +170,14 @@
             animation: fadeUp 0.8s ease forwards 0.2s;
         }
 
+        .hero-title {
+            width: 100%;
+        }
+
         .logo {
             max-width: 360px;
             width: 80%;
+            height: auto;
             opacity: 0;
             animation: fadeUp 0.8s ease forwards 0.4s;
         }
@@ -315,15 +411,6 @@
         .social-widget-icons a:hover {
             opacity: 0.4;
         }
-        footer {
-            text-align: center;
-            padding: 32px;
-            font-size: 0.7rem;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
-            opacity: 0.4;
-            border-top: 1px solid #2a2a2a;
-        }
 
         @keyframes fadeUp {
             from { opacity: 0; transform: translateY(30px); }
@@ -343,7 +430,13 @@
     <!-- HERO -->
     <header>
         <p class="tagline-top">Authentic · Handmade · Fresh</p>
-        <img src="logo.png" alt="Luali Pizza" class="logo">
+        <h1 class="hero-title">
+            <picture>
+                <source srcset="images/logo.webp" type="image/webp">
+                <img src="logo.png" alt="Luali Pizza" class="logo" width="1168" height="863">
+            </picture>
+            <span class="sr-only"> – handmade Neapolitan pizza in Chelmsford and Braintree, Essex</span>
+        </h1>
         <div class="locations">
             <span>Chelmsford</span>
             <span class="divider">—</span>
@@ -351,15 +444,15 @@
         </div>
 
         <div class="social-links">
-            <a href="https://instagram.com/lualipizza" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://facebook.com/lualipizza" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-            <a href="https://tiktok.com/@lualipizza" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://instagram.com/lualipizza" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/lualipizza" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://tiktok.com/@lualipizza" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
         </div>
     </header>
 
     <!-- HOURS -->
     <div class="hours-band">
-        Popping up across <strong>Essex</strong> on <strong>Friday & Saturday</strong> nights — follow us to find out where
+        Popping up across <strong>Essex</strong> on <strong>Friday &amp; Saturday</strong> nights — follow us to find out where
     </div>
 
     <!-- ABOUT -->
@@ -369,64 +462,92 @@
 
     <!-- MENU -->
     <section class="menu-section" id="menu">
-        <div class="section-label">Our Menu</div>
+        <h2 class="section-label">Our Menu</h2>
 
         <div class="menu-item">
             <div>
-                <div class="menu-item-name">Margherita</div>
+                <h3 class="menu-item-name">Margherita</h3>
                 <div class="menu-item-desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Basil</div>
             </div>
         </div>
 
         <div class="menu-item">
             <div>
-                <div class="menu-item-name">Pepperoni</div>
+                <h3 class="menu-item-name">Pepperoni</h3>
                 <div class="menu-item-desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Pepperoni</div>
             </div>
         </div>
 
         <div class="menu-item">
             <div>
-                <div class="menu-item-name">Ham & Mushroom</div>
+                <h3 class="menu-item-name">Ham &amp; Mushroom</h3>
                 <div class="menu-item-desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Ham · Sautéed Mushrooms</div>
             </div>
         </div>
 
         <div class="menu-item">
             <div>
-                <div class="menu-item-name">Pesto Funghi</div>
+                <h3 class="menu-item-name">Pesto Funghi</h3>
                 <div class="menu-item-desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Sautéed Mushroom · Pesto Oil</div>
             </div>
         </div>
 
         <div class="menu-item">
             <div>
-                <div class="menu-item-name">Spicy Meat Feast</div>
+                <h3 class="menu-item-name">Spicy Meat Feast</h3>
                 <div class="menu-item-desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Pepperoni · Ham · Spicy Nduja · Red Onion</div>
             </div>
         </div>
 
         <div class="menu-item">
             <div>
-                <div class="menu-item-name">Cheesy Garlic Bread</div>
+                <h3 class="menu-item-name">Cheesy Garlic Bread</h3>
                 <div class="menu-item-desc">Garlic Butter · Fior di Latte Mozzarella · Parsley</div>
             </div>
         </div>
 
     </section>
 
-    <footer>
-        &copy; 2026 Luali Pizza · Chelmsford & Braintree
+    <!-- SITE FOOTER (keep identical on every page) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-name">Luali Pizza</p>
+                <p>Handmade Neapolitan pizza<br>Chelmsford, Essex</p>
+                <p><a class="footer-phone" href="tel:+447301573944">07301&nbsp;573&nbsp;944</a></p>
+                <div class="footer-social">
+                    <a href="https://instagram.com/lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com/lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://tiktok.com/@lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div>
+                <p class="footer-heading">Areas we cover</p>
+                <!-- TODO: add the other towns you want to be found in -->
+                <p>Chelmsford, Braintree and across Essex</p>
+                <p class="footer-heading">Pop-ups</p>
+                <p>Friday &amp; Saturday, 5pm–9pm</p>
+            </div>
+            <div>
+                <p class="footer-heading">Explore</p>
+                <ul>
+                    <li><a href="/#menu">Our menu</a></li>
+                    <li><a href="https://order.lualipizza.com/" target="_blank" rel="noopener">Pre-order</a></li>
+                    <li><a href="/privateevents.html">Pizza catering for private events</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Luali Pizza</p>
     </footer>
 
     <!-- SOCIAL WIDGET -->
     <div class="social-widget" id="socialWidget">
-        <button class="social-widget-close" onclick="closeWidget()">✕</button>
-        <p>Follow us for specials & updates</p>
+        <button type="button" class="social-widget-close" onclick="closeWidget()" aria-label="Close">✕</button>
+        <p>Follow us for specials &amp; updates</p>
         <div class="social-widget-icons">
-            <a href="https://instagram.com/lualipizza" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://facebook.com/lualipizza" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-            <a href="https://tiktok.com/@lualipizza" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://instagram.com/lualipizza" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/lualipizza" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://tiktok.com/@lualipizza" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
         </div>
     </div>
 
