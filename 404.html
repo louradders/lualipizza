@@ -12,44 +12,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="/css/site.css">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            background: #111;
-            color: #fff;
-            font-family: 'Lato', sans-serif;
-            font-weight: 300;
-        }
-
-        nav {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            padding: 20px;
-            background: rgba(15,15,15,0.97);
-            border-bottom: 1px solid #2a2a2a;
-        }
-
-        @media (max-width: 400px) {
-            nav { gap: 20px; padding: 16px; }
-        }
-
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.4em;
-            text-transform: uppercase;
-            transition: opacity 0.3s ease;
-        }
-
-        nav a:hover { opacity: 0.4; }
-
         main {
             max-width: 660px;
             margin: 0 auto;
-            padding: 120px 24px;
+            padding: 160px 24px 120px;
             text-align: center;
         }
 
@@ -104,10 +70,11 @@
 </head>
 <body>
 
-    <nav>
+    <nav class="site-nav" aria-label="Main">
         <a href="/#menu">Menu</a>
         <a href="https://order.lualipizza.com/" target="_blank" rel="noopener">Pre-order</a>
-        <a href="/privateevents.html">Private Events</a>
+        <a href="/privateevents.html">Events</a>
+        <a href="/about.html">About</a>
     </nav>
 
     <main>
@@ -135,8 +102,7 @@
             </div>
             <div>
                 <p class="footer-heading">Areas we cover</p>
-                <!-- TODO: add the other towns you want to be found in -->
-                <p>Chelmsford, Braintree and across Essex</p>
+                <p>Chelmsford, Braintree and all of Essex, plus London and surrounding areas</p>
                 <p class="footer-heading">Pop-ups</p>
                 <p>Friday &amp; Saturday, 5pm–9pm</p>
             </div>
@@ -145,7 +111,11 @@
                 <ul>
                     <li><a href="/#menu">Our menu</a></li>
                     <li><a href="https://order.lualipizza.com/" target="_blank" rel="noopener">Pre-order</a></li>
-                    <li><a href="/privateevents.html">Pizza catering for private events</a></li>
+                    <li><a href="/privateevents.html">Pizza catering for events</a></li>
+                    <li><a href="/wedding-pizza-catering.html">Wedding pizza catering</a></li>
+                    <li><a href="/party-pizza-catering.html">Birthday &amp; party catering</a></li>
+                    <li><a href="/corporate-pizza-catering.html">Corporate pizza catering</a></li>
+                    <li><a href="/about.html">About Luali Pizza</a></li>
                 </ul>
             </div>
         </div>
