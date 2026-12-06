@@ -158,9 +158,31 @@ h2.section-label {
     opacity: 0.5;
 }
 
-@media (max-width: 560px) {
-    .site-nav { gap: 18px; padding: 18px 12px; }
-    .site-nav a { font-size: 0.65rem; letter-spacing: 0.2em; }
+.site-nav {
+    align-items: center;
+    padding: 13px 20px;
+}
+
+.site-nav a.nav-cta {
+    border: 1px solid #fff;
+    padding: 7px 6px 7px 12px; /* less on the right: letter-spacing adds trailing space */
+}
+
+.site-nav a.nav-cta:hover {
+    background: #fff;
+    color: #111;
+    opacity: 1;
+}
+
+@media (max-width: 720px) {
+    .site-nav { gap: 22px; }
+    .site-nav a { letter-spacing: 0.25em; }
+}
+
+@media (max-width: 480px) {
+    .site-nav { gap: 13px; padding: 14px 8px; }
+    .site-nav a { font-size: 0.62rem; letter-spacing: 0.12em; }
+    .site-nav a.nav-cta { padding: 6px 6px 6px 8px; }
 }
 
 /* CONTENT PAGES */
