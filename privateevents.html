@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pizza Catering in Essex for Weddings &amp; Parties | Luali Pizza</title>
-    <meta name="description" content="Handmade Neapolitan pizza catering for weddings, birthday parties and corporate events in Chelmsford, Braintree and across Essex. Check your date.">
+    <meta name="description" content="Handmade Neapolitan pizza catering for weddings, birthday parties and corporate events across Essex and London. Quoted per head. Check your date.">
     <link rel="canonical" href="https://www.lualipizza.com/privateevents.html">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Luali Pizza">
     <meta property="og:locale" content="en_GB">
     <meta property="og:title" content="Pizza Catering in Essex for Weddings &amp; Parties | Luali Pizza">
-    <meta property="og:description" content="Handmade Neapolitan pizza catering for weddings, birthday parties and corporate events in Chelmsford, Braintree and across Essex. Check your date.">
+    <meta property="og:description" content="Handmade Neapolitan pizza catering for weddings, birthday parties and corporate events across Essex and London. Quoted per head. Check your date.">
     <meta property="og:url" content="https://www.lualipizza.com/privateevents.html">
     <meta property="og:image" content="https://www.lualipizza.com/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -23,9 +23,9 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="/css/site.css">
 
     <script type="application/ld+json">
     {
@@ -36,125 +36,58 @@
           "@id": "https://www.lualipizza.com/privateevents.html#service",
           "name": "Pizza catering for private events",
           "serviceType": "Event catering",
-          "description": "Handmade Neapolitan pizza catering for weddings, birthday parties, corporate events and other private events in Chelmsford, Braintree and across Essex.",
-          "provider": { "@id": "https://www.lualipizza.com/#business" },
+          "description": "Handmade Neapolitan pizza catering for weddings, birthday parties, corporate events and other private events in Essex, London and surrounding areas. Buffet-style service for 50 or more guests, quoted per head.",
+          "provider": {
+            "@id": "https://www.lualipizza.com/#business"
+          },
           "areaServed": [
-            { "@type": "City", "name": "Chelmsford" },
-            { "@type": "City", "name": "Braintree" },
-            { "@type": "AdministrativeArea", "name": "Essex" }
+            {
+              "@type": "AdministrativeArea",
+              "name": "Essex"
+            },
+            {
+              "@type": "City",
+              "name": "London"
+            },
+            {
+              "@type": "City",
+              "name": "Chelmsford"
+            },
+            {
+              "@type": "City",
+              "name": "Braintree"
+            }
           ],
           "url": "https://www.lualipizza.com/privateevents.html"
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.lualipizza.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Private events", "item": "https://www.lualipizza.com/privateevents.html" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.lualipizza.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Events",
+              "item": "https://www.lualipizza.com/privateevents.html"
+            }
           ]
         }
       ]
     }
     </script>
     <style>
-        html { scroll-behavior: smooth; }
+        .page-hero { padding-bottom: 80px; }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: #111;
-            color: #fff;
-            font-family: 'Lato', sans-serif;
-            font-weight: 300;
-        }
-
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 100;
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            padding: 20px;
-            background: rgba(15,15,15,0.97);
-            backdrop-filter: blur(8px);
-            border-bottom: 1px solid #2a2a2a;
-        }
-
-        @media (max-width: 400px) {
-            nav { gap: 20px; padding: 16px; }
-        }
-
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.4em;
-            text-transform: uppercase;
-            transition: opacity 0.3s ease;
-        }
-
-        nav a:hover { opacity: 0.4; }
-
-        /* HERO */
-        header {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 140px 20px 80px;
-            border-bottom: 1px solid #111;
-        }
-
-        header p {
-            font-size: 0.75rem;
-            letter-spacing: 0.4em;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-            opacity: 0;
-            animation: fadeUp 0.8s ease forwards 0.2s;
-        }
-
-        header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(36px, 8vw, 90px);
-            font-weight: 900;
-            line-height: 1.05;
-            opacity: 0;
-            animation: fadeUp 0.8s ease forwards 0.4s;
-        }
-
-        header .sub {
-            font-size: 0.8rem;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
-            opacity: 0;
-            margin-top: 24px;
-            animation: fadeUp 0.8s ease forwards 0.6s;
-            font-weight: 300;
-        }
-
-        /* FORM SECTION */
         .form-section {
             max-width: 660px;
             margin: 0 auto;
-            padding: 80px 40px 100px;
-        }
-
-        .section-label {
-            font-size: 0.7rem;
-            letter-spacing: 0.5em;
-            text-transform: uppercase;
-            margin-bottom: 48px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid #444;
+            padding: 40px 40px 100px;
+            scroll-margin-top: 60px;
         }
 
         .form-grid {
@@ -165,7 +98,7 @@
 
         @media (max-width: 560px) {
             .form-grid { grid-template-columns: 1fr; }
-            .form-section { padding: 60px 24px 80px; }
+            .form-section { padding: 40px 24px 80px; }
         }
 
         .field {
@@ -177,7 +110,7 @@
             grid-column: 1 / -1;
         }
 
-        label {
+        .form-section label {
             font-size: 0.65rem;
             letter-spacing: 0.4em;
             text-transform: uppercase;
@@ -185,8 +118,9 @@
             margin-bottom: 10px;
         }
 
-        input,
-        textarea {
+        .form-section input,
+        .form-section select,
+        .form-section textarea {
             font-family: 'Lato', sans-serif;
             font-weight: 300;
             font-size: 1rem;
@@ -194,23 +128,30 @@
             background: transparent;
             border: none;
             border-bottom: 1px solid #555;
+            border-radius: 0;
             padding: 8px 0;
             outline: none;
             transition: border-color 0.3s ease;
             width: 100%;
         }
 
-        input:focus,
-        textarea:focus {
+        .form-section select option {
+            background: #111;
+            color: #fff;
+        }
+
+        .form-section input:focus,
+        .form-section select:focus,
+        .form-section textarea:focus {
             border-bottom-color: #fff;
         }
 
-        input::placeholder,
-        textarea::placeholder {
+        .form-section input::placeholder,
+        .form-section textarea::placeholder {
             opacity: 0.35;
         }
 
-        textarea {
+        .form-section textarea {
             resize: vertical;
             min-height: 100px;
         }
@@ -246,36 +187,166 @@
             font-style: italic;
             opacity: 0.7;
         }
-
-
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
     </style>
 </head>
 <body>
 
-    <nav>
-        <a href="index.html#menu">Menu</a>
+    <nav class="site-nav" aria-label="Main">
+        <a href="/#menu">Menu</a>
         <a href="https://order.lualipizza.com/" target="_blank" rel="noopener">Pre-order</a>
-        <a href="privateevents.html">Private Events</a>
+        <a href="/privateevents.html" aria-current="page">Events</a>
+        <a href="/about.html">About</a>
     </nav>
 
-    <header>
-        <p>Luali Pizza</p>
-        <h1>Private Events</h1>
-        <p class="sub">Catering enquiries &amp; bookings</p>
+    <header class="page-hero">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Events</span></nav>
+        <p class="eyebrow">Private events</p>
+        <h1>Pizza Catering for Weddings, Parties &amp; Events in Essex</h1>
+        <p class="lead">Luali Pizza brings handmade Neapolitan pizza to weddings, birthday parties, corporate events and private celebrations across Essex, London and the surrounding areas. We cook on site and serve buffet-style for 50 guests or more. Every event is quoted per head.</p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="#enquire">Check your date</a>
+            <a class="btn" href="tel:+447301573944">Call&nbsp;07301&nbsp;573&nbsp;944</a>
+        </div>
     </header>
 
-    <section class="form-section">
-        <h2 class="section-label">Tell us about your event</h2>
+    <main>
+    <section class="section">
+        <h2>Events we cater</h2>
+        <div class="card-grid">
+            <a class="card" href="/wedding-pizza-catering.html">
+                <h3>Weddings</h3>
+                <p>Relaxed buffet-style wedding food that keeps guests happy and on the dance floor.</p>
+                <span class="more">Wedding pizza catering →</span>
+            </a>
+            <a class="card" href="/party-pizza-catering.html">
+                <h3>Birthdays &amp; parties</h3>
+                <p>18ths, 21sts, 30ths, 40ths, 50ths, garden parties and family celebrations.</p>
+                <span class="more">Party pizza catering →</span>
+            </a>
+            <a class="card" href="/corporate-pizza-catering.html">
+                <h3>Corporate events</h3>
+                <p>Office parties, staff summer and Christmas parties, and team days.</p>
+                <span class="more">Corporate pizza catering →</span>
+            </a>
+        </div>
+        <p class="note">Having a different kind of event? Christenings, anniversaries, fundraisers and community events are all welcome. Tell us about it in the form below.</p>
+    </section>
 
-        <!-- Replace YOUR_FORM_ID with your Formspree form ID after signing up at formspree.io -->
+    <section class="section">
+        <h2>At a glance</h2>
+        <dl class="key-facts">
+            <div><dt>Guests</dt><dd>50 or more</dd></div>
+            <div><dt>Pricing</dt><dd>Quoted per head</dd></div>
+            <div><dt>Where</dt><dd>Essex, London &amp; nearby</dd></div>
+            <div><dt>Service</dt><dd>Buffet style</dd></div>
+            <div><dt>Dietary</dt><dd>Veggie, vegan &amp; gluten-free</dd></div>
+            <div><dt>Peace of mind</dt><dd>Fully insured, 5-star food hygiene</dd></div>
+        </dl>
+    </section>
+
+    <section class="section">
+        <h2>How it works</h2>
+        <ol class="steps">
+            <li><span><strong>Enquire.</strong> Fill in the form below with your date, venue and guest numbers, or give us a call.</span></li>
+            <li><span><strong>Get your quote.</strong> We'll check your date and send you a per-head quote.</span></li>
+            <li><span><strong>Choose your pizzas.</strong> Pick a selection from our menu, and tell us about any vegetarian, vegan or gluten-free guests.</span></li>
+            <li><span><strong>We cook on site.</strong> On the day we set up, cook fresh and serve buffet-style.</span></li>
+            <li><span><strong>We pack away.</strong> When service ends we pack our kit down, and you carry on with your event.</span></li>
+        </ol>
+    </section>
+
+    <section class="section prose">
+        <h2>What's included</h2>
+        <p>The whole catering experience is included. We supply everything, from the napkins to the pizza.</p>
+        <ul>
+            <li><strong>Set-up on the day.</strong> We arrive, set up our gazebo and get the oven going.</li>
+            <li><strong>Pizza cooked on site.</strong> Handmade dough, fresh tomato sauce and Fior di Latte mozzarella.</li>
+            <li><strong>Buffet-style service.</strong> A spread of the pizzas you've chosen, kept coming while we serve.</li>
+            <li><strong>Everything you need to eat it.</strong> From the napkins to the pizza, we bring it all.</li>
+            <li><strong>Pack-down.</strong> We pack our kit away when service ends.</li>
+        </ul>
+    </section>
+
+    <section class="section prose" id="menu">
+        <h2>The menu</h2>
+        <p>For events, you choose a selection of pizzas from our menu and we serve them buffet-style.</p>
+        <ul class="menu-list">
+            <li><span class="name">Margherita</span><span class="desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Basil</span></li>
+            <li><span class="name">Pepperoni</span><span class="desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Pepperoni</span></li>
+            <li><span class="name">Ham &amp; Mushroom</span><span class="desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Ham · Sautéed Mushrooms</span></li>
+            <li><span class="name">Pesto Funghi</span><span class="desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Sautéed Mushroom · Pesto Oil</span></li>
+            <li><span class="name">Spicy Meat Feast</span><span class="desc">Fresh Tomato Sauce · Fior di Latte Mozzarella · Pepperoni · Ham · Spicy Nduja · Red Onion</span></li>
+            <li><span class="name">Cheesy Garlic Bread</span><span class="desc">Garlic Butter · Fior di Latte Mozzarella · Parsley</span></li>
+        </ul>
+        <p class="note">We can cater for <strong>vegetarian, vegan and gluten-free</strong> guests. Tell us your numbers when you enquire and we'll plan the pizzas around them.</p>
+    </section>
+
+    <section class="section prose">
+        <h2>Practical details for your venue</h2>
+        <p>At the moment we cook from our own <strong>gazebo set-up</strong>, so we need a flat space outdoors close to your guests. A pizza trailer is coming soon.</p>
+        <!-- TODO(owner): add the space you need (e.g. 3m x 3m), whether you need power or water, and how long set-up and pack-down take. -->
+        <p>We'll talk through space and access with you, and with your venue if needed, before the day.</p>
+        <p>Luali Pizza is <strong>fully insured</strong> and has a <strong>5-star food hygiene rating</strong>.</p>
+    </section>
+
+    <section class="section prose">
+        <h2>Where we cater</h2>
+        <p>We cater at wedding venues, marquees, gardens, halls, offices and private homes. We're based in Chelmsford and cater across all of Essex, London and the surrounding areas.</p>
+        <p>That includes Chelmsford, Braintree, Witham, Maldon, Great Dunmow, Colchester, Brentwood, Billericay, Basildon, Southend-on-Sea, Harlow and Saffron Walden, as well as venues across London. If you're not sure we cover your venue, just ask.</p>
+    </section>
+
+    <section class="section">
+        <h2>Questions</h2>
+        <div class="faq">
+            <details>
+                <summary>How much does pizza catering cost in Essex?</summary>
+                <p>We quote per head, so the price depends on your guest numbers, date and venue. Fill in the enquiry form below and we'll come back to you with a quote.</p>
+            </details>
+            <details>
+                <summary>What is the minimum number of guests?</summary>
+                <p>We ideally cater for 50 guests or more. There's no real upper limit.</p>
+            </details>
+            <details>
+                <summary>Do you have a pizza van?</summary>
+                <p>Not a van. At the moment we cook from our own gazebo set-up, and a pizza trailer is coming soon. Either way, we cook fresh on site at your event.</p>
+            </details>
+            <details>
+                <summary>How do you serve the pizza?</summary>
+                <p>Buffet-style. You choose a selection of different pizzas from our menu and we lay them out for your guests to help themselves.</p>
+            </details>
+            <details>
+                <summary>Do you cater for vegetarian, vegan and gluten-free guests?</summary>
+                <p>Yes, we can provide vegetarian, vegan and gluten-free options. Tell us your numbers in the dietary requirements box.</p>
+            </details>
+            <details>
+                <summary>Where do you cater?</summary>
+                <p>We're based in Chelmsford and cater across all of Essex, London and the surrounding areas.</p>
+            </details>
+            <details>
+                <summary>Are you insured?</summary>
+                <p>Yes. Luali Pizza is fully insured and has a 5-star food hygiene rating.</p>
+            </details>
+        </div>
+    </section>
+    </main>
+
+    <section class="section form-section" id="enquire">
+        <h2 class="section-label">Tell us about your event</h2>
         <form id="enquiryForm" action="https://formspree.io/f/xjglrbdb" method="POST">
             <input type="hidden" name="_replyto" value="lualipizza@gmail.com">
 
             <div class="form-grid">
+
+                <div class="field full">
+                    <label for="event_type">Type of Event</label>
+                    <select id="event_type" name="event_type">
+                        <option value="">Choose one…</option>
+                        <option value="Wedding">Wedding</option>
+                        <option value="Birthday or party">Birthday or party</option>
+                        <option value="Corporate event">Corporate event</option>
+                        <option value="Other private event">Other private event</option>
+                    </select>
+                </div>
 
                 <div class="field">
                     <label for="name">Your Name</label>
@@ -325,39 +396,8 @@
         </form>
 
         <p class="success-msg" id="successMsg">Thank you — we'll be in touch shortly.</p>
+        <p class="related">Prefer to talk? Call us on <a href="tel:+447301573944">07301&nbsp;573&nbsp;944</a>.</p>
     </section>
-
-    <!-- SITE FOOTER (keep identical on every page) -->
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <div>
-                <p class="footer-name">Luali Pizza</p>
-                <p>Handmade Neapolitan pizza<br>Chelmsford, Essex</p>
-                <p><a class="footer-phone" href="tel:+447301573944">07301&nbsp;573&nbsp;944</a></p>
-                <div class="footer-social">
-                    <a href="https://instagram.com/lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-                    <a href="https://facebook.com/lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
-                    <a href="https://tiktok.com/@lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
-                </div>
-            </div>
-            <div>
-                <p class="footer-heading">Areas we cover</p>
-                <!-- TODO: add the other towns you want to be found in -->
-                <p>Chelmsford, Braintree and across Essex</p>
-                <p class="footer-heading">Pop-ups</p>
-                <p>Friday &amp; Saturday, 5pm–9pm</p>
-            </div>
-            <div>
-                <p class="footer-heading">Explore</p>
-                <ul>
-                    <li><a href="/#menu">Our menu</a></li>
-                    <li><a href="https://order.lualipizza.com/" target="_blank" rel="noopener">Pre-order</a></li>
-                    <li><a href="/privateevents.html">Pizza catering for private events</a></li>
-                </ul>
-            </div>
-        </div>
-        <p class="footer-copy">&copy; 2026 Luali Pizza</p>
-    </footer>
 
     <script>
         const form = document.getElementById('enquiryForm');
@@ -376,7 +416,49 @@
                 alert('Something went wrong — please email us directly at lualipizza@gmail.com');
             }
         });
+
+        // Pre-select the event type from links like privateevents.html?type=wedding#enquire
+        (function () {
+            const map = { wedding: 'Wedding', party: 'Birthday or party', corporate: 'Corporate event', other: 'Other private event' };
+            const type = new URLSearchParams(window.location.search).get('type');
+            if (type && map[type]) document.getElementById('event_type').value = map[type];
+        })();
     </script>
+
+    <!-- SITE FOOTER (keep identical on every page) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-name">Luali Pizza</p>
+                <p>Handmade Neapolitan pizza<br>Chelmsford, Essex</p>
+                <p><a class="footer-phone" href="tel:+447301573944">07301&nbsp;573&nbsp;944</a></p>
+                <div class="footer-social">
+                    <a href="https://instagram.com/lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com/lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://tiktok.com/@lualipizza" target="_blank" rel="noopener" aria-label="Luali Pizza on TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div>
+                <p class="footer-heading">Areas we cover</p>
+                <p>Chelmsford, Braintree and all of Essex, plus London and surrounding areas</p>
+                <p class="footer-heading">Pop-ups</p>
+                <p>Friday &amp; Saturday, 5pm–9pm</p>
+            </div>
+            <div>
+                <p class="footer-heading">Explore</p>
+                <ul>
+                    <li><a href="/#menu">Our menu</a></li>
+                    <li><a href="https://order.lualipizza.com/" target="_blank" rel="noopener">Pre-order</a></li>
+                    <li><a href="/privateevents.html">Pizza catering for events</a></li>
+                    <li><a href="/wedding-pizza-catering.html">Wedding pizza catering</a></li>
+                    <li><a href="/party-pizza-catering.html">Birthday &amp; party catering</a></li>
+                    <li><a href="/corporate-pizza-catering.html">Corporate pizza catering</a></li>
+                    <li><a href="/about.html">About Luali Pizza</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Luali Pizza</p>
+    </footer>
 
 </body>
 </html>
