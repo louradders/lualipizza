@@ -515,3 +515,57 @@ h2.section-label {
 @media (max-width: 560px) {
     .form-intro { padding: 0 24px; }
 }
+
+/* Event photos */
+.photo {
+    margin: 32px 0 0;
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #2a2a2a;
+}
+
+.photo.portrait img {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.photo figcaption {
+    margin-top: 12px;
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #aaa;
+    text-align: center;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+}
+
+.photo-grid .photo { margin: 0; }
+
+.photo-grid .photo.portrait { grid-row: span 2; }
+
+.photo-grid .photo.portrait img {
+    max-width: none;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+@media (max-width: 560px) {
+    .photo-grid { grid-template-columns: 1fr; }
+    .photo-grid .photo.portrait { grid-row: auto; }
+}
+
+.events-intro {
+    line-height: 1.8;
+    color: #ddd;
+    margin-bottom: 32px;
+}

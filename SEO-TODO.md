@@ -6,15 +6,14 @@ Everything the website can't do on its own. Work through it top to bottom.
 
 | What | Where it goes |
 |---|---|
-| **Event photos.** Send the real photos. For each one tell me the event type, roughly how many guests and the nearest town (e.g. "Wedding evening food, near Great Dunmow"). I'll compress them, add descriptive alt text and place them. | A photo slot in "Why pizza works" on each event page (`TODO` comments), plus a gallery page once there are 6+ photos |
-| **A photo of you at work** and **your name** (first name is fine). Couples and AI assistants both look for a real person behind the business. | `about.html` (`TODO` comment) |
-| **Space you need for the gazebo** (e.g. 3m × 3m), whether you need **power or water**, and **set-up / pack-down time**. Venues always ask. | "Practical details" on the hub and all three event pages |
-| **Plates and clear-up.** The pages say you bring "everything from the napkins to the pizza" and pack your kit away. Confirm plates are included, and whether you clear up your serving area. | "What's included" on every event page |
-| **Wedding breakfast.** The wedding page leads with evening food. Do you also do the main meal (wedding breakfast)? If yes, I'll add it. | `wedding-pizza-catering.html` |
+| **A wedding photo.** The wedding page is the only event page without one. Drop it into `images/` with a file name like the others (e.g. "Wedding at X Barn, Great Dunmow - 120 guests.jpg"). | "Why pizza works" on `wedding-pizza-catering.html` (`TODO` comment) |
+| **A photo of you at work.** Couples and AI assistants both look for a real person behind the business. | `about.html` |
+| **What was the Elm Farm event?** (wedding, party, corporate...). If it was a wedding, the photo can go on the wedding page. | Captions |
+| **Naming Porsche.** The corporate page and events page say "Porsche event". Check you're happy to name them publicly, or I'll change it to "car club event". | `corporate-pizza-catering.html`, `privateevents.html` |
 | **Town list.** The pages name Chelmsford, Braintree, Witham, Maldon, Great Dunmow, Colchester, Brentwood, Billericay, Basildon, Southend-on-Sea, Harlow and Saffron Walden, plus London. Remove any you don't want, or add the ones you do. | "Where we cater" on every event page |
-| **Business customers.** Can you invoice companies? Are you VAT registered? | `corporate-pizza-catering.html` |
 | **Pizza trailer.** Tell me when it arrives so I can update "gazebo set-up" everywhere. | All event pages, `llms.txt` |
 | **Reviews.** Once you have real ones (Google reviews or quotes customers have agreed to), I'll add them to the pages. | Event pages |
+| **More photos over time.** Each new event photo with its file name saying event, place and guests. Once there are 6+, I'll add a gallery page. | Gallery |
 
 ## 2. Straight after the new pages go live
 
