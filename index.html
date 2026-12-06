@@ -233,6 +233,19 @@
         .social-links a:hover {
             opacity: 0.4;
         }
+        .hero-events {
+            margin-top: 36px;
+            opacity: 0;
+            animation: fadeUp 0.8s ease forwards 1s;
+        }
+
+        .hero-events p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: clamp(18px, 2.6vw, 22px);
+            margin-bottom: 20px;
+        }
+
         .hours-band {
             background: #1a1a1a;
             color: #fff;
@@ -405,7 +418,8 @@
             right: 12px;
             cursor: pointer;
             font-size: 14px;
-            opacity: 0.4;
+            color: #fff;
+            opacity: 0.6;
             background: none;
             border: none;
             font-family: 'Lato', sans-serif;
@@ -478,6 +492,11 @@
             <a href="https://facebook.com/lualipizza" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
             <a href="https://tiktok.com/@lualipizza" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
         </div>
+
+        <div class="hero-events">
+            <p>Pizza catering for weddings, parties &amp; corporate events</p>
+            <a class="btn btn-primary" href="privateevents.html#enquire">Check your date</a>
+        </div>
     </header>
 
     <!-- HOURS -->
@@ -487,7 +506,7 @@
 
     <!-- ABOUT -->
     <div class="about-section">
-        <p>Neapolitan authentic pizzas made from scratch, popping up every Friday and Saturday evening across Essex. Simple ingredients, proper dough, no shortcuts.</p>
+        <p>Authentic Neapolitan pizzas made from scratch, popping up every Friday and Saturday evening across Essex. Simple ingredients, proper dough, no shortcuts.</p>
     </div>
 
     <!-- MENU -->
@@ -602,7 +621,7 @@
 
     <!-- SOCIAL WIDGET -->
     <div class="social-widget" id="socialWidget">
-        <button type="button" class="social-widget-close" onclick="closeWidget()" aria-label="Close">✕</button>
+        <button type="button" class="social-widget-close" onclick="closeWidget()" aria-label="Close this message">✕</button>
         <p>Follow us for specials &amp; updates</p>
         <div class="social-widget-icons">
             <a href="https://instagram.com/lualipizza" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
