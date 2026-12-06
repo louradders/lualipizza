@@ -595,3 +595,51 @@ h2.section-label {
 .prose .photo + p {
     margin-top: 24px;
 }
+
+/* Sticky enquiry bar (phones only) */
+.mobile-cta {
+    display: none;
+}
+
+@media (max-width: 720px) {
+    .has-mobile-cta { padding-bottom: 64px; }
+
+    .mobile-cta {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 90;
+        background: rgba(15,15,15,0.97);
+        border-top: 1px solid #2a2a2a;
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+        gap: 8px;
+        transition: transform 0.3s ease;
+    }
+
+    .mobile-cta.is-hidden {
+        transform: translateY(110%);
+    }
+
+    .mobile-cta a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 46px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: #fff;
+        border: 1px solid #fff;
+    }
+
+    .mobile-cta .mc-enquire {
+        background: #fff;
+        color: #111;
+    }
+}
