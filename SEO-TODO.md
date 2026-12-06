@@ -6,10 +6,7 @@ Everything the website can't do on its own. Work through it top to bottom.
 
 | What | Where it goes |
 |---|---|
-| **A wedding photo.** The wedding page is the only event page without one. Drop it into `images/` with a file name like the others (e.g. "Wedding at X Barn, Great Dunmow - 120 guests.jpg"). | "Why pizza works" on `wedding-pizza-catering.html` (`TODO` comment) |
 | **A photo of you at work.** Couples and AI assistants both look for a real person behind the business. | `about.html` |
-| **What was the Elm Farm event?** (wedding, party, corporate...). If it was a wedding, the photo can go on the wedding page. | Captions |
-| **Naming Porsche.** The corporate page and events page say "Porsche event". Check you're happy to name them publicly, or I'll change it to "car club event". | `corporate-pizza-catering.html`, `privateevents.html` |
 | **Town list.** The pages name Chelmsford, Braintree, Witham, Maldon, Great Dunmow, Colchester, Brentwood, Billericay, Basildon, Southend-on-Sea, Harlow and Saffron Walden, plus London. Remove any you don't want, or add the ones you do. | "Where we cater" on every event page |
 | **Pizza trailer.** Tell me when it arrives so I can update "gazebo set-up" everywhere. | All event pages, `llms.txt` |
 | **Reviews.** Once you have real ones (Google reviews or quotes customers have agreed to), I'll add them to the pages. | Event pages |
