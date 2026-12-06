@@ -112,8 +112,8 @@
         }
 
         .form-section label {
-            font-size: 0.65rem;
-            letter-spacing: 0.4em;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
             text-transform: uppercase;
             font-weight: 700;
             margin-bottom: 10px;
@@ -128,7 +128,7 @@
             color: #fff;
             background: transparent;
             border: none;
-            border-bottom: 1px solid #555;
+            border-bottom: 1px solid #777;
             border-radius: 0;
             padding: 8px 0;
             outline: none;
@@ -149,7 +149,20 @@
 
         .form-section input::placeholder,
         .form-section textarea::placeholder {
-            opacity: 0.35;
+            color: #8a8a8a;
+            opacity: 1;
+        }
+
+        .form-section .optional {
+            font-weight: 300;
+            letter-spacing: 0.05em;
+            text-transform: none;
+            color: #aaa;
+        }
+
+        .form-section input,
+        .form-section select {
+            min-height: 44px;
         }
 
         .form-section textarea {
@@ -370,12 +383,17 @@
 
                 <div class="field">
                     <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+                    <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="name" required>
                 </div>
 
                 <div class="field">
                     <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Phone Number <span class="optional">(optional)</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="If you'd like a call back" autocomplete="tel">
                 </div>
 
                 <div class="field">
@@ -393,7 +411,7 @@
                     <input type="time" id="time" name="time" required>
                 </div>
 
-                <div class="field">
+                <div class="field full">
                     <label for="venue">Venue / Location</label>
                     <input type="text" id="venue" name="venue" placeholder="e.g. The Barn, Chelmsford" required>
                 </div>
