@@ -591,3 +591,7 @@ h2.section-label {
     color: #ddd;
     margin-bottom: 32px;
 }
+
+.prose .photo + p {
+    margin-top: 24px;
+}
